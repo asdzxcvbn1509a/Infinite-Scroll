@@ -42,7 +42,6 @@ body {
   text-rendering: optimizeLegibility;
 }
 
-/* Header */
 .site-header {
   text-align: center;
   padding: clamp(32px, 6vw, 64px) 20px 24px;
@@ -71,7 +70,6 @@ body {
   padding: 0 16px;
 }
 
-/* Main / grid */
 main {
   width: 100%;
   max-width: var(--max-width);
@@ -148,7 +146,6 @@ main {
   }
 }
 
-/* Loader */
 .loader {
   display: flex;
   justify-content: center;
@@ -176,7 +173,6 @@ main {
   }
 }
 
-/* Footer */
 .site-footer {
   text-align: center;
   padding: 24px 16px 40px;
@@ -196,7 +192,6 @@ main {
   border-bottom-color: var(--accent);
 }
 
-/* Responsive tweaks */
 @media (max-width: 900px) {
   .img-container {
     grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
